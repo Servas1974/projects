@@ -294,12 +294,15 @@
         const user2_cost = parseFloat(data.field2) * 1.5;
         const user3_cost = parseFloat(data.field3) * 1.5;
         const user4_cost = parseFloat(data.field4) * 1.5;
+        const user5_cost = parseFloat(data.field5) * 1.5;
 
         secondRowCells[1].textContent = user2_cost.toFixed(1);
         secondRowCells[2].textContent = user3_cost.toFixed(1);
         secondRowCells[3].textContent = user4_cost.toFixed(1);
+        secondRowCells[4].textContent = user5_cost.toFixed(1);
 
-        const ownerEnergy = parseFloat(totalEnergy) - (user2_cost + user3_cost + user4_cost);
+
+        const ownerEnergy = parseFloat(totalEnergy) - (user2_cost + user3_cost + user4_cost+ user5_cost);
         secondRowCells[0].textContent = ownerEnergy.toFixed(1);
       }
     }
